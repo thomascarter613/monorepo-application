@@ -1,0 +1,8 @@
+packages:
+  - "apps/*"
+  - "services/*"
+  - "packages/*"
+  - "tools/*"
+  - "examples/*"
+minimumReleaseAgeExclude:
+  - '@types/node@26.0.1'

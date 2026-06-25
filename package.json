@@ -1,0 +1,22 @@
+{
+  "name": "monorepo-application",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-native governance-grade polyglot software factory monorepo.",
+  "packageManager": "pnpm@11.9.0",
+  "scripts": {
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "lint": "biome lint .",
+    "typecheck": "nx run-many -t typecheck",
+    "test": "nx run-many -t test",
+    "build": "nx run-many -t build",
+    "graph": "nx graph",
+    "affected": "nx affected -t build test typecheck lint"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.1",
+    "typescript": "^6.0.3"
+  }
+}

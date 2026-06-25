@@ -1,0 +1,12 @@
+[tools]
+node = "24.14.0"
+pnpm = "11.9.0"
+rust = "stable"
+
+[tasks.install]
+description = "Install workspace dependencies"
+run = "pnpm install"
+
+[tasks.check]
+description = "Run full local validation"
+run = "pnpm check"
