@@ -1,0 +1,160 @@
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:03.979Z - [Client] Starting new daemon server in background
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:04.081Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.278Z - New daemon starting from: /data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/daemon/server/server.js
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.279Z - New daemon __dirname: /data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/daemon/server
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.279Z - New daemon nxVersion: 23.0.1
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.279Z - New daemon getInstalledNxVersion(): 23.0.1
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.282Z - Time taken for 'workspace context init' 1.1719439999999963ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.288Z - [Server] Starting outdated check interval (20ms)
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.289Z - Started listening on: /tmp/df88df3a8b0de50fde4e/d.sock
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:04.292Z - [Client] Server available
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:04.292Z - [Client] Daemon server started, pid=3426537
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:04.292Z - [Messenger] Setting up socket listeners
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:04.292Z - [Messenger] listen() complete
+DEBUG nx::native::watch::watcher: watching started origin=/data/Workspace/tutorials/software-factory-tutorials/monorepo-application
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.293Z - [WATCHER]: Subscribed to changes within: /data/Workspace/tutorials/software-factory-tutorials/monorepo-application (native)
+DEBUG nx::native::watch::watcher: watching started origin=/data/Workspace/tutorials/software-factory-tutorials/monorepo-application
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.297Z - [LATEST-NX]: Pulling latest Nx...
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.303Z - [AI-AGENTS]: Starting agent configuration status computation
+[isolated-plugin] spawned worker for "/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/js" (pid: 3426593, socket: /tmp/plugin3426537-0-220.344327.sock)
+[isolated-plugin] spawned worker for "/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/package-json" (pid: 3426599, socket: /tmp/plugin3426537-1-225.865732.sock)
+[isolated-plugin] spawned worker for "/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 3426605, socket: /tmp/plugin3426537-2-231.247244.sock)
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.321Z - Time taken for 'loadSpecifiedNxPlugins' 23.84961100000001ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.325Z - Established a connection. Number of open connections: 1
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.326Z - Established a connection. Number of open connections: 2
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.328Z - Closed a connection. Number of open connections: 1
+[plugin-worker] "/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/js" (pid: 3426593) listening on /tmp/plugin3426537-0-220.344327.sock
+Time taken for 'plugin worker 3426593 code loading' 115.294388ms
+[isolated-plugin] connected to worker for "/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/js" (pid: 3426593)
+[isolated-plugin] connected to worker for "/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/package-json" (pid: 3426599)
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.463Z - Time taken for 'start-plugin-worker:/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/js' 157.662175ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.463Z - Time taken for 'start-plugin-worker:/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/package-json' 153.37103199999999ms
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:04.463Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:04.463Z - [Messenger] Message sent
+[plugin-worker] "/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/package-json" (pid: 3426599) listening on /tmp/plugin3426537-1-225.865732.sock
+[plugin-worker] "/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/package-json" (pid: 3426599) connected
+Time taken for 'plugin worker 3426599 code loading' 114.933656ms
+[plugin-worker] "/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/js" (pid: 3426593) connected
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.465Z - Received raw message of length 9095
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.465Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.466Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: force-flush END count=0 replies=1 elapsed=10.157636ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.477Z - Reusing in-memory cached project graph because no files changed.
+[plugin-worker] "/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 3426605) listening on /tmp/plugin3426537-2-231.247244.sock
+Time taken for 'plugin worker 3426605 code loading' 112.610582ms
+[isolated-plugin] connected to worker for "/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 3426605)
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.477Z - Time taken for 'start-plugin-worker:/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json' 162.54774100000003ms
+[plugin-worker] "/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 3426605) connected
+[plugin-worker] "/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/package-json" (pid: 3426599) loaded successfully
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.538Z - Time taken for 'Load Nx Plugin: /data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/package-json' 241.510621ms
+[plugin-worker] "/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/js" (pid: 3426593) loaded successfully
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.538Z - Time taken for 'Load Nx Plugin: /data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/js' 242.558525ms
+[plugin-worker] "/data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 3426605) loaded successfully
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.557Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.557Z - [REQUEST]: 
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.558Z - [REQUEST]: 
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.560Z - Streaming message to client: progress update for topic graph-construction
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:04.561Z - [Messenger] Received message, length: 47
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.561Z - Time taken for 'loadDefaultNxPlugins' 260.53968899999995ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.561Z - Time taken for 'Load Nx Plugin: /data/Workspace/tutorials/software-factory-tutorials/monorepo-application/node_modules/.pnpm/nx@23.0.1/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json' 259.730083ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.561Z - Time taken for 'hash changed files from watcher' 0.19443899999998848ms
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.566Z - Streaming message to client: progress update for topic graph-construction
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:04.567Z - [Messenger] Received message, length: 153
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.578Z - Streaming message to client: progress update for topic graph-construction
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:04.579Z - [Messenger] Received message, length: 112
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.593Z - Streaming message to client: progress update for topic graph-construction
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:04.594Z - [Messenger] Received message, length: 47
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.602Z - Streaming message to client: progress update for topic graph-construction
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:04.603Z - [Messenger] Received message, length: 47
+Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 30.756395999999995ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.603Z - Time taken for 'build-project-configs' 38.725333000000035ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.603Z - Time taken for 'createNodes:merge' 3.767400000000066ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.603Z - Time taken for 'native-file-deps' 0.02241900000001351ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.603Z - Time taken for 'get-workspace-files' 0.32315700000003744ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.603Z - Time taken for 'read cache' 0.11628599999994549ms
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.614Z - Streaming message to client: progress update for topic graph-construction
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:04.615Z - [Messenger] Received message, length: 47
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.618Z - [SYNC]: collect registered sync generators
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.620Z - Wrote project graph cache to /data/Workspace/tutorials/software-factory-tutorials/monorepo-application/.nx/workspace-data/project-graph.json
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.620Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.620Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.621Z - [REQUEST]: Responding to the client. project-graph
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.621Z - Done responding to the client project-graph
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.621Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 154. Response time: 1.
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:04.621Z - [Messenger] Received message, length: 148372
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.622Z - Time taken for 'total for creating and serializing project graph' 154.72323700000004ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.623Z - Time taken for 'total execution time for createProjectGraph()' 18.17050400000005ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.623Z - Time taken for 'createDependencies' 14.036016000000018ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.623Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 13.649441000000024ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.623Z - Time taken for 'createMetadata' 0.025281999999947402ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.623Z - Time taken for 'serialize graph' 0.7719600000000355ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.623Z - Time taken for 'write cache' 1.5110250000000178ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:04.713Z - Closed a connection. Number of open connections: 0
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.633Z - Established a connection. Number of open connections: 1
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.634Z - Closed a connection. Number of open connections: 0
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.635Z - Established a connection. Number of open connections: 1
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:05.636Z - [Messenger] Setting up socket listeners
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.637Z - Established a connection. Number of open connections: 2
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:05.637Z - [Messenger] listen() complete
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.637Z - Closed a connection. Number of open connections: 1
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:05.749Z - [Messenger] Sending message type: GET_NX_CONSOLE_STATUS
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:05.750Z - [Messenger] Message sent
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.753Z - Received raw message of length 9095
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.753Z - Received json message of type GET_NX_CONSOLE_STATUS
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.754Z - Serializing response for GET_NX_CONSOLE_STATUS message in json mode
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.754Z - Responding to GET_NX_CONSOLE_STATUS message
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.754Z - [REQUEST]: Responding to the client. handleGetNxConsoleStatus
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.755Z - Done responding to the client handleGetNxConsoleStatus
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.755Z - Handled json message GET_NX_CONSOLE_STATUS. Handling time: 0. Response time: 1.
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:05.755Z - [Messenger] Received message, length: 22
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:05.807Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:05.807Z - [Messenger] Message sent
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.807Z - Received raw message of length 32
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.808Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.808Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: force-flush END count=0 replies=1 elapsed=10.14248ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.818Z - Reusing in-memory cached project graph because no files changed.
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.819Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.819Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.819Z - [REQUEST]: Responding to the client. project-graph
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.819Z - Done responding to the client project-graph
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.819Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 11. Response time: 0.
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:05.820Z - [Messenger] Received message, length: 148372
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:05.821Z - Time taken for 'total for creating and serializing project graph' 10.919679000000087ms
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:06.112Z - [Messenger] Setting up socket listeners
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:06.112Z - [Messenger] listen() complete
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:06.112Z - [Messenger] Sending message type: REGISTER_PROJECT_GRAPH_LISTENER
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:06.112Z - [Messenger] Message sent
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:06.113Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:06.113Z - [Messenger] Message sent
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:06.119Z - Established a connection. Number of open connections: 2
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:06.120Z - Received raw message of length 32
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:06.120Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:06.120Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: force-flush END count=0 replies=1 elapsed=10.140455ms
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:06.130Z - Reusing in-memory cached project graph because no files changed.
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:06.131Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:06.131Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:06.131Z - [REQUEST]: Responding to the client. project-graph
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:06.131Z - Done responding to the client project-graph
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:06.131Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 11. Response time: 0.
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:06.131Z - Received raw message of length 42
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:06.132Z - Received json message of type REGISTER_PROJECT_GRAPH_LISTENER
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:06.132Z - Time taken for 'total for creating and serializing project graph' 10.825463000000127ms
+[NX v23.0.1 Daemon Client] - 2026-06-25T12:25:06.132Z - [Messenger] Received message, length: 148372
+Fetching nx...
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:14.937Z - [LATEST-NX]: Successfully pulled latest Nx to /tmp/tmp-3426537-NBPAUbNkG23i
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:14.993Z - [NX-CONSOLE]: Using local implementation (NX_USE_LOCAL=true or inner call)
+DEBUG nx::native::ide::install: Detected editor: Unknown
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:15.076Z - [NX-CONSOLE]: Console status check completed, shouldPrompt: false
+DEBUG nx::native::ide::install: Editor command 'code' not found
+DEBUG nx::native::ide::install: Editor command 'code-insiders' not found
+DEBUG nx::native::ide::install: Cursor extension installation not supported on this platform
+DEBUG nx::native::ide::install: No command available for editor: Cursor
+DEBUG nx::native::ide::install: Cursor extension installation not supported on this platform
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:15.102Z - [AI-AGENTS]: Agent configuration status computation completed: 0 fully configured, 0 outdated, 0 partially configured, 4 non-configured
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:38.313Z - Closed a connection. Number of open connections: 1
+[NX v23.0.1 Daemon Server] - 2026-06-25T12:25:38.367Z - Closed a connection. Number of open connections: 0

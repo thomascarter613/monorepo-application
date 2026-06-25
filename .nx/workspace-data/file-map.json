@@ -1,0 +1,91 @@
+{
+  "version": "6.0",
+  "nxVersion": "23.0.1",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".github/CODEOWNERS",
+        "hash": "2087882797310776886"
+      },
+      {
+        "file": ".github/PULL_REQUEST_TEMPLATE/default.md",
+        "hash": "189414565914422703"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "10153599425390520527"
+      },
+      {
+        "file": "CONTRIBUTING.md",
+        "hash": "7908774332443201563"
+      },
+      {
+        "file": "LICENSE",
+        "hash": "9696840307022351509"
+      },
+      {
+        "file": "README.md",
+        "hash": "570984736021143862"
+      },
+      {
+        "file": "SECURITY.md",
+        "hash": "683481975962666953"
+      },
+      {
+        "file": "SUPPORT.md",
+        "hash": "12984129844606739366"
+      },
+      {
+        "file": "docs/product/charter.md",
+        "hash": "18282133460988703091"
+      },
+      {
+        "file": "docs/product/principles.md",
+        "hash": "7335085582814917433"
+      },
+      {
+        "file": "mise.toml",
+        "hash": "15223048003408603540"
+      },
+      {
+        "file": "nx.json",
+        "hash": "10882355828605375868"
+      },
+      {
+        "file": "package.json",
+        "hash": "3997657054022511444"
+      },
+      {
+        "file": "pnpm-lock.yaml",
+        "hash": "6128917830466110106"
+      },
+      {
+        "file": "pnpm-workspace.yaml",
+        "hash": "17823190102559659412"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "9638504544931229567"
+      }
+    ],
+    "projectFileMap": {
+      "@factory/config": [
+        {
+          "file": "packages/config/package.json",
+          "hash": "7794046226735082195"
+        },
+        {
+          "file": "packages/config/src/index.ts",
+          "hash": "1600528718563541604"
+        },
+        {
+          "file": "packages/config/tsconfig.json",
+          "hash": "13530225412750459421"
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "6897584786673451927"
+}

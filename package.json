@@ -16,7 +16,9 @@
     "affected": "nx affected -t build test typecheck lint"
   },
   "devDependencies": {
+    "@nx/js": "^23.0.1",
     "@types/node": "^26.0.1",
+    "nx": "^23.0.1",
     "typescript": "^6.0.3"
   }
 }

@@ -4,5 +4,7 @@ packages:
   - "packages/*"
   - "tools/*"
   - "examples/*"
+allowBuilds:
+  nx: true
 minimumReleaseAgeExclude:
   - '@types/node@26.0.1'
