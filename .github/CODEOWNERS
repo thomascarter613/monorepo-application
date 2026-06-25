@@ -1,0 +1,9 @@
+# Default ownership. Replace with real GitHub usernames or teams.
+* @your-org/maintainers
+
+/apps/ @your-org/app-owners
+/services/ @your-org/service-owners
+/packages/ @your-org/package-owners
+/infra/ @your-org/platform-owners
+/policies/ @your-org/security-owners
+/agents/ @your-org/ai-governance-owners

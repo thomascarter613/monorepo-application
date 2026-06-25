@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+coverage/
+.next/
+.nx/cache/
+.turbo/
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/settings.json
+target/
